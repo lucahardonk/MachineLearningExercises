@@ -5,7 +5,7 @@ Hands-on exercises for the *Introduction to Machine Learning* course at the Univ
 ---
 ![Poster](project_description_files/project_poster.png)
 
---
+---
 ## Core project idea
 
 Most courses teach backpropagation as a formula. This project treats it as something you can *measure*. The pipeline is deliberately split into four scripts, each answering one question:
