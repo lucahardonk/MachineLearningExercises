@@ -2,10 +2,10 @@
 
 Hands-on exercises for the *Introduction to Machine Learning* course at the University of Trento (UniTn). The repository has one core project: **build a multilayer perceptron, train it on MNIST, then take backpropagation apart** — verifying the gradients numerically and inspecting what the network actually learned.
 
----
+
 ![Poster](project_description_files/project_poster.png)
 
----
+
 ## Core project idea
 
 Most courses teach backpropagation as a formula. This project treats it as something you can *measure*. The pipeline is deliberately split into four scripts, each answering one question:
